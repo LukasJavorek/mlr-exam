@@ -2,7 +2,12 @@
 
 Complete bilingual study guides, interactive offline apps, Anki decks, sketch drills, and quick-reference maps for the **Machine Learning (MPA-MLR)** oral exam (FEEC, Brno University of Technology).
 
-> **Tip:** To use the interactive HTML apps (`*.html`), download the repository (**Code → Download ZIP**), unzip it, and double-click any `.html` file in your browser — everything works **100% offline** with built-in math rendering.
+> **Open Interactive Apps Online (no download needed):**
+> - [All 29 Interactive Lecture Playgrounds](https://lukasjavorek.github.io/mlr-exam/MLR_Interactive_Apps.html)
+> - [Explain the Equation Trainer (112 formulas, EN / CZ / EN+CZ)](https://lukasjavorek.github.io/mlr-exam/training/MLR_Equation_Trainer.html)
+> - [Diagnostic Quiz & 25-Topic Mastery Tracker (EN / CZ)](https://lukasjavorek.github.io/mlr-exam/training/MLR_Diagnostic_Quiz.html)
+>
+> **Download Everything Offline:** [Download ZIP](https://github.com/LukasJavorek/mlr-exam/archive/refs/heads/main.zip) — unzip and double-click any `.html` file in your browser (100% offline).
 
 ---
 
